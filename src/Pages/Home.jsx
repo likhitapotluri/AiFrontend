@@ -23,11 +23,11 @@ export default function Home() {
 				<section className="bg-white rounded-2xl shadow-md p-6 sm:p-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
 					<div>
 						<h1 className="text-2xl sm:text-3xl font-extrabold text-indigo-900 leading-tight">
-							Get your PDFs summarized and images generated — concise results for technical documents
+							Get your PDFs summarized and media generated — images & videos for technical documents
 						</h1>
 						<p className="mt-4 text-sm sm:text-base text-gray-600 max-w-xl">
-							Upload technical PDFs and receive clear, focused summaries and generated images.
-							Try 5 free uploads without creating an account. Sign up for unlimited uploads and to review your summaries and images.
+							Upload technical PDFs and receive clear, focused summaries + generated images + short videos.
+							Try 5 free uploads without creating an account. Sign up for unlimited uploads and to review your summaries, images and videos.
 						</p>
 
 						<div className="mt-6 flex flex-col sm:flex-row gap-3">
@@ -72,8 +72,8 @@ export default function Home() {
 								<div className="flex items-center gap-3 p-3 bg-white rounded">
 									<FileText size={18} className="text-indigo-900" />
 									<div>
-										<div className="text-sm font-medium text-indigo-900">Concise summaries & images</div>
-										<div className="text-xs text-gray-600">Optimized for technical content — summaries + generated images</div>
+										<div className="text-sm font-medium text-indigo-900">Concise summaries, images & videos</div>
+										<div className="text-xs text-gray-600">Optimized for technical content — summaries + generated images + short videos</div>
 									</div>
 								</div>
 							</div>

@@ -185,9 +185,9 @@ export default function UploadPublic() {
 			<div className="max-w-5xl mx-auto px-4">
 				<header className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
 					<div>
-						<h1 className="text-lg sm:text-2xl font-bold text-indigo-900">Get your PDFs summarized — Free Trial</h1>
+						<h1 className="text-lg sm:text-2xl font-bold text-indigo-900">Get your PDFs summarized — images & videos included (Free Trial)</h1>
 						<div className="mt-1 flex items-center gap-3">
-							<p className="text-xs sm:text-sm text-gray-600">Try up to 5 PDFs without an account. Sign up for history and unlimited uploads.</p>
+							<p className="text-xs sm:text-sm text-gray-600">Try up to 5 PDFs without an account. Summaries + generated images + videos. Sign up for history and unlimited uploads.</p>
 						</div>
 					</div>
 
@@ -277,7 +277,7 @@ export default function UploadPublic() {
 											disabled={!selectedFile || loading}
 											className="w-full sm:w-auto inline-flex items-center gap-2 px-4 py-2 bg-indigo-900 text-white rounded disabled:opacity-60 justify-center"
 										>
-											{loading ? 'Uploading...' : 'Summarize (trial)'}
+											{loading ? 'Uploading...' : 'Summarize & Generate (trial)'}
 										</button>
 									</div>
 								</div>

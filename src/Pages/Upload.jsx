@@ -197,8 +197,8 @@ export default function UploadPage() {
 				<div className="bg-gradient-to-r from-indigo-600 to-indigo-400 p-6">
 					<div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
 						<div>
-							<h1 className="text-3xl font-extrabold text-white">Get your PDFs summarized and images generated</h1>
-							<p className="mt-1 text-indigo-100">Upload technical PDFs and receive concise, focused summaries and generated images.</p>
+							<h1 className="text-3xl font-extrabold text-white">Get your PDFs summarized and media generated (images & videos)</h1>
+							<p className="mt-1 text-indigo-100">Upload technical PDFs and receive concise summaries + generated images + videos.</p>
 						</div>
 						<button onClick={reloadPage} className="inline-flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-full w-full sm:w-auto justify-center">
 							<RefreshCw size={16} className="opacity-90" /> Reload
@@ -339,7 +339,7 @@ export default function UploadPage() {
 										disabled={!selectedFile || loading}
 										className="w-full sm:flex-1 px-4 py-2 bg-indigo-900 hover:bg-indigo-800 text-white rounded font-medium disabled:opacity-60"
 									>
-										{loading ? 'Uploading...' : 'Summarize'}
+										{loading ? 'Uploading...' : 'Summarize & Generate'}
 									</button>
 								</div>
 							</div>
