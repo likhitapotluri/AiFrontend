@@ -9,7 +9,7 @@ export default function UploadPage() {
 	const [selectedFile, setSelectedFile] = useState(null);
 	const [loading, setLoading] = useState(false);
 	const [summary, setSummary] = useState('');
-	const [error, setError] = useState('');
+	const [, setError] = useState('');
 	const [dragActive, setDragActive] = useState(false);
 	const [imageBase64, setImageBase64] = useState(null);
 	const [videoBase64, setVideoBase64] = useState(null);
@@ -82,7 +82,7 @@ export default function UploadPage() {
 				let cls = data.classifierOutput;
 				try {
 					if (typeof cls === 'string' && cls.trim()) cls = JSON.parse(cls);
-				} catch {}
+				} catch { /* empty */ }
 
 				toast.info(data.message);
 
